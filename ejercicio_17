@@ -1,0 +1,36 @@
+Algoritmo Ejercicio_17
+	Definir tipo Como Entero
+	Definir motos, autos, camiones Como Entero
+	Definir recaudacion Como Real
+	motos = 0
+	autos = 0
+	camiones = 0
+	recaudacion = 0
+	Escribir "Tipo de vehiculo (1,2,3 o 0 para salir):"
+	Leer tipo
+	Mientras tipo <> 0 Hacer
+		Segun tipo Hacer
+			1:
+				motos = motos + 1
+				recaudacion = recaudacion + 500
+			2:
+				autos = autos + 1
+				recaudacion = recaudacion + 1000
+			3:
+				camiones = camiones + 1
+				recaudacion = recaudacion + 2000
+		FinSegun
+		Escribir "Tipo de vehiculo:"
+		Leer tipo
+	FinMientras
+	Si motos > autos Y motos > camiones Entonces
+		Escribir "Transitaron mas motos"
+	SiNo
+		Si autos > camiones Entonces
+			Escribir "Transitaron mas autos"
+		SiNo
+			Escribir "Transitaron mas camiones"
+		FinSi
+	FinSi
+	Escribir "Recaudacion total: $", recaudacion
+FinAlgoritmo
