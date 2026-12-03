@@ -1,0 +1,30 @@
+Algoritmo Ejercicio_12
+	Definir opcion Como Entero
+	Definir saldo, monto Como Real
+	saldo = 50000
+	Repetir
+		Escribir "1. Consultar saldo"
+		Escribir "2. Depositar dinero"
+		Escribir "3. Extraer dinero"
+		Escribir "4. Salir"
+		Leer opcion
+
+		Segun opcion Hacer
+			1:
+				Escribir "Saldo: $", saldo
+			2:
+				Escribir "Monto a depositar:"
+				Leer monto
+				saldo = saldo + monto
+			3:
+				Escribir "Monto a extraer:"
+				Leer monto
+				Si monto <= saldo Entonces
+					saldo = saldo - monto
+				SiNo
+					Escribir "Saldo insuficiente"
+				FinSi
+		FinSegun
+
+	Hasta Que opcion = 4
+FinAlgoritmo
