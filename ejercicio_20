@@ -1,0 +1,23 @@
+Algoritmo Ejercicio_20
+	Definir bateria, consumo Como Real
+	Definir ciclos Como Entero
+	bateria = 100
+	ciclos = 0
+	Mientras bateria > 0 Hacer
+		Escribir "Ingrese el consumo (1 a 25):"
+		Leer consumo
+		Si consumo >= 1 Y consumo <= 25 Entonces
+			bateria = bateria - consumo
+			ciclos = ciclos + 1
+			Si bateria < 15 Y bateria > 0 Entonces
+				Escribir "Modo ahorro activado"
+			FinSi
+			Si bateria < 0 Entonces
+				bateria = 0
+			FinSi
+		SiNo
+			Escribir "Consumo invalido"
+		FinSi
+	FinMientras
+	Escribir "La bateria duro ", ciclos, " ciclos."
+FinAlgoritm
