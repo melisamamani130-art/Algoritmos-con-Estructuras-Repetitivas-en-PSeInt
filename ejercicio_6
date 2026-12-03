@@ -1,0 +1,22 @@
+Algoritmo Ejercicio_6
+	Definir precio, subtotal, descuento, iva, total Como Real
+	subtotal = 0
+	Escribir "Ingrese el precio del producto (0 para terminar):"
+	Leer precio
+	Mientras precio <> 0 Hacer
+		subtotal = subtotal + precio
+		Escribir "Ingrese el precio del producto:"
+		Leer precio
+	FinMientras
+	descuento = 0
+	Si subtotal > 20000 Entonces
+		descuento = subtotal * 0.10
+	FinSi
+	iva = (subtotal - descuento) * 0.21
+	total = subtotal - descuento + iva
+	Escribir "Subtotal: ", subtotal
+	Escribir "Descuento: ", descuento
+	Escribir "IVA: ", iva
+	Escribir "Total: ", total
+FinAlgoritmo
+
