@@ -1,0 +1,44 @@
+Algoritmo Ejercicio_16
+	Definir edad, estado Como Entero
+	Definir total, casados, sumaEdadCasados Como Entero
+	Definir solteros25, viudos Como Entero
+	Definir promedioCasados, porcentaje Como Real
+	total = 0
+	casados = 0
+	sumaEdadCasados = 0
+	solteros25 = 0
+	viudos = 0
+	Escribir "Ingrese la edad (0 para finalizar):"
+	Leer edad
+	Mientras edad <> 0 Hacer
+		Escribir "Estado civil (1-Soltero 2-Casado 3-Viudo):"
+		Leer estado
+		total = total + 1
+		Si estado = 2 Entonces
+			casados = casados + 1
+			sumaEdadCasados = sumaEdadCasados + edad
+		FinSi
+		Si estado = 1 Y edad < 25 Entonces
+			solteros25 = solteros25 + 1
+		FinSi
+		Si estado = 3 Entonces
+			viudos = viudos + 1
+		FinSi
+		Escribir "Ingrese la edad (0 para finalizar):"
+		Leer edad
+	FinMientras
+	Si casados > 0 Entonces
+		promedioCasados = sumaEdadCasados / casados
+	SiNo
+		promedioCasados = 0
+	FinSi
+	Si total > 0 Entonces
+		porcentaje = (solteros25 * 100) / total
+	SiNo
+		porcentaje = 0
+	FinSi
+	Escribir "Promedio de edad de casados: ", promedioCasados
+	Escribir "Porcentaje de solteros menores de 25: ", porcentaje, "%"
+	Escribir "Cantidad de viudos: ", viudos
+FinAlgoritmo
+
