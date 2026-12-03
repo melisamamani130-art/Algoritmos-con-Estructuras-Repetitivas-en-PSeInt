@@ -1,0 +1,17 @@
+Algoritmo Ejercicio14
+	Definir medida Como Real
+	Definir validas, defectuosas Como Entero
+	validas = 0
+	defectuosas = 0
+	Repetir
+		Escribir "Ingrese la medida:"
+		Leer medida
+		Si medida >= 9.5 Y medida <= 10.5 Entonces
+			validas = validas + 1
+			defectuosas = 0
+		SiNo
+			defectuosas = defectuosas + 1
+		FinSi
+	Hasta Que defectuosas = 3
+	Escribir "Piezas validas: ", validas
+FinAlgoritmo
