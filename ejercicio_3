@@ -1,0 +1,15 @@
+Algoritmo Ejercicio_3
+	Definir mes, M Como Entero
+	Definir capital, saldo, ganancia Como Real
+	Escribir "Capital inicial:"
+	Leer capital
+	Escribir "Cantidad de meses:"
+	Leer M
+	saldo = capital
+	Para mes = 1 Hasta M Hacer
+		saldo = saldo + (saldo * 0.025)
+		Escribir "Mes ", mes, ": ", saldo
+	FinPara
+	ganancia = saldo - capital
+	Escribir "Ganancia total: ", ganancia
+FinAlgoritmo
