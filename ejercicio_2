@@ -1,0 +1,27 @@
+Algoritmo Ejercicio_2
+	Definir N, i Como Entero
+	Definir nota1, nota2, nota3, promedio, sumaProm Como Real
+	Definir aprobados Como Entero
+	Escribir "Cantidad de alumnos:"
+	Leer N
+	sumaProm = 0
+	aprobados = 0
+	Para i = 1 Hasta N Hacer
+		Escribir "Nota 1:"
+		Leer nota1
+		Escribir "Nota 2:"
+		Leer nota2
+		Escribir "Nota 3:"
+		Leer nota3
+		promedio = (nota1 + nota2 + nota3) / 3
+		sumaProm = sumaProm + promedio
+		Si promedio >= 6 Entonces
+			Escribir "Aprobado"
+			aprobados = aprobados + 1
+		SiNo
+			Escribir "Desaprobado"
+		FinSi
+	FinPara
+	Escribir "Promedio general: ", sumaProm / N
+	Escribir "Total aprobados: ", aprobados
+FinAlgoritmo
