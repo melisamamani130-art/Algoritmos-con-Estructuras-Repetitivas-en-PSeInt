@@ -1,0 +1,28 @@
+Algoritmo Ejercicio_9
+	Definir secreto, numero, intentos Como Entero
+	secreto = 50
+	intentos = 0
+	Escribir "Adivine el numero:"
+	Leer numero
+	Mientras numero <> secreto Hacer
+		intentos = intentos + 1
+		Si numero < secreto Entonces
+			Escribir "El numero secreto es MAYOR"
+		SiNo
+			Escribir "El numero secreto es MENOR"
+		FinSi
+		Leer numero
+	FinMientras
+	intentos = intentos + 1
+	Escribir "Adivinaste."
+	Si intentos <= 3 Entonces
+		Escribir "Excelente"
+	SiNo
+		Si intentos <= 7 Entonces
+			Escribir "Bueno"
+		SiNo
+			Escribir "Puede mejorar"
+		FinSi
+	FinSi
+	Escribir "Intentos: ", intentos
+FinAlgoritmo
