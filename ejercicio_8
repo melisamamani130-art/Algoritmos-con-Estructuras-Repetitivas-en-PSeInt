@@ -1,0 +1,16 @@
+Algoritmo Ejercicio_8
+	Definir bacterias, objetivo Como Real
+	Definir horas Como Entero
+	Escribir "Cantidad inicial de bacterias:"
+	Leer bacterias
+	Escribir "Objetivo:"
+	Leer objetivo
+	horas = 0
+	Mientras bacterias < objetivo Hacer
+		bacterias = bacterias * 3
+		bacterias = bacterias - (bacterias * 0.10)
+		horas = horas + 3
+	FinMientras
+	Escribir "Horas transcurridas: ", horas
+	Escribir "Bacterias: ", bacterias
+FinAlgoritmo
