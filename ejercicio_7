@@ -1,0 +1,19 @@
+Algoritmo Ejercicio_7
+	Definir tanque, litros Como Real
+	Definir atendidos Como Entero
+	Escribir "Litros disponibles:"
+	Leer tanque
+	atendidos = 0
+	Escribir "Litros solicitados:"
+	Leer litros
+	Mientras litros <= tanque Hacer
+		tanque = tanque - litros
+		atendidos = atendidos + 1
+		Escribir "Litros solicitados:"
+		Leer litros
+	FinMientras
+	Escribir "No hay combustible suficiente."
+	Escribir "Vehiculos atendidos: ", atendidos
+	Escribir "Litros restantes: ", tanque
+FinAlgoritmo
+
