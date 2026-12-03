@@ -1,0 +1,25 @@
+Algoritmo Ejercicio_19
+	Definir monto, saldo Como Real
+	Definir operaciones Como Entero
+	saldo = 0
+	operaciones = 0
+	Escribir "Ingrese un monto (0 para terminar):"
+	Leer monto
+	Mientras monto <> 0 Hacer
+		Si monto > 0 Entonces
+			saldo = saldo + monto
+			operaciones = operaciones + 1
+		SiNo
+			Si Abs(monto) <= saldo Entonces
+				saldo = saldo + monto
+				operaciones = operaciones + 1
+			SiNo
+				Escribir "Operacion rechazada"
+			FinSi
+		FinSi
+		Escribir "Ingrese un monto:"
+		Leer monto
+	FinMientras
+	Escribir "Saldo final: ", saldo
+	Escribir "Operaciones exitosas: ", operaciones
+FinAlgoritmo
