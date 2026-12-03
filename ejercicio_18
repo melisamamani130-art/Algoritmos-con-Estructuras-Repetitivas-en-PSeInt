@@ -1,0 +1,23 @@
+Algoritmo Ejercicio_18
+	Definir N, cantidad, numero, divisor Como Entero
+	Definir primo Como Logico
+	Escribir "Ingrese la cantidad de numeros primos:"
+	Leer N
+	cantidad = 0
+	numero = 2
+	Mientras cantidad < N Hacer
+		primo = Verdadero
+		divisor = 2
+		Mientras divisor < numero Y primo Hacer
+			Si numero MOD divisor = 0 Entonces
+				primo = Falso
+			FinSi
+			divisor = divisor + 1
+		FinMientras
+		Si primo Entonces
+			Escribir numero
+			cantidad = cantidad + 1
+		FinSi
+		numero = numero + 1
+	FinMientras
+FinAlgoritmo
